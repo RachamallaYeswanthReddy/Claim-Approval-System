@@ -20,36 +20,28 @@ An AI-powered Insurance Claim Approval System built using **LangGraph** and **Op
 ## Workflow
 
 ```
-Insurance Claim
-        │
-        ▼
-Claim Classification
-        │
-        ▼
-Evidence Retrieval
-        │
-        ▼
-Risk Scoring
-        │
-        ▼
- ┌───────────────┐
- │ Risk < 0.7 ?  │
- └───────┬───────┘
-         │
-   Yes   │   No
-         │
-         ▼
- Auto Approval
-         │
-         ▼
- Final Decision
-
-         OR
-
- Human Review
-         │
-         ▼
- Final Decision
+                    Insurance Claim
+                           │
+                           ▼
+                Claim Classification
+                           │
+                           ▼
+                 Evidence Retrieval
+                           │
+                           ▼
+                  Risk Score Calculation
+                           │
+                           ▼
+                  Is Risk Score < 0.7?
+                    ┌────────┴────────┐
+                  Yes               No
+                   │                 │
+                   ▼                 ▼
+           Auto Approval      Human Review
+                   │                 │
+                   └────────┬────────┘
+                            ▼
+                   Final Claim Decision
 ```
 
 ---
